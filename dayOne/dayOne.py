@@ -16,5 +16,7 @@ def main():
 
         print(int(arr.pop(0)[0]) * int(arr.pop(0)[0]) * int(arr.pop(0)[0]))
 
+        print(int(arr.pop(-1)[0]) * int(arr.pop(-1)[0]) * int(arr.pop(-1)[0]))
+
 if __name__ == "__main__":
     main()
